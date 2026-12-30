@@ -27,5 +27,5 @@ See `docs/BUILDING.md` (coming soon) for platform notes and future release links
 ## Building / Setup
 
 ```bash
-git clone [https://github.com/CodeBrend/Berylium.git](https://github.com/CodeBrend/Berylium.git)
+git clone https://github.com/CodeBrend/Berylium.git
 cd Berylium
